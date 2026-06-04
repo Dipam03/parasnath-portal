@@ -1,0 +1,5 @@
+export { default as Home } from './Home'
+export { default as Booking } from './Booking'
+export { default as IdVerification } from './IdVerification'
+export { default as Payment } from './Payment'
+export { default as Success } from './Success'
